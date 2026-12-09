@@ -1,0 +1,7 @@
+{
+  "name": "research-assistant",
+  "description": "Resume long-running coding/research projects. Loads project context from ./context/, recaps where you left off, and assists in direct or Socratic mode as appropriate. Curates context updates at end of session.",
+  "version": "0.1.0",
+  "author": { "name": "Abel" },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "research",
+  "description": "Personal research-assistant marketplace. Contains tooling for resuming long-running coding and research projects.",
+  "owner": { "name": "Abel" },
+  "plugins": [
+    {
+      "name": "research-assistant",
+      "source": "./research-assistant",
+      "description": "Resume a long-running coding/research project. Loads project context from ./context/, recaps where you left off, and assists in direct or Socratic mode as appropriate."
+    }
+  ]
+}
